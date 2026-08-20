@@ -1,0 +1,13 @@
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Env (contient les identifiants de la base) — ne jamais commiter
+.env
+
+# OS
+.DS_Store
